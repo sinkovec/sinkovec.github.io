@@ -37,8 +37,8 @@
 
 <script lang="ts" setup>
 import moment from 'moment'
-import resume from '../data/resume.yaml'
-import data from '../data/letter.yaml'
+import resume from '~~/data/resume.yaml'
+import data from '~~/data/letter.yaml'
 
 const basics = resume.basics
 </script>

@@ -9,7 +9,7 @@
 </template>
 
 <script lang="ts" setup>
-import data from '../data/projects.yaml'
+import data from '~~/data/projects.yaml'
 
 function projectMapper(item: any) {
   return {

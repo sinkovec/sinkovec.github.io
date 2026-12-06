@@ -4,7 +4,9 @@
       :title="title"
       class="bg-primary text-neutral-50 px-4"
     />
-    <div class="flex flex-col px-4 pt-2 pb-4 gap-4 text-xs">
+    <div
+      class="flex flex-col px-4 pt-2 pb-3 gap-2.5 text-[11.5px] leading-snug"
+    >
       <div v-for="(item, index) in items" :key="index" class="flex flex-col">
         <div v-for="(role, roleIndex) in item.roles" :key="roleIndex">
           <div class="flex justify-between">
@@ -25,7 +27,10 @@
           </div>
         </div>
         <div>
-          <NuxtLink :to="item.organisation.url">
+          <NuxtLink
+            :to="item.organisation.url"
+            class="text-gray-400 hover:text-gray-400 decoration-current"
+          >
             <span class="italic">{{ item.organisation.name }}</span>
           </NuxtLink>
         </div>

@@ -18,14 +18,14 @@ export default <Partial<Config>>{
       },
       fontFamily: {
         mono: [
-          '"JetBrains Mono"',
+          '"JetBrains Mono Variable"',
           'ui-monospace',
           'Menlo',
           'Consolas',
           'monospace',
         ],
         sans: [
-          'Inter',
+          '"Inter Variable"',
           'system-ui',
           '-apple-system',
           '"Segoe UI"',
