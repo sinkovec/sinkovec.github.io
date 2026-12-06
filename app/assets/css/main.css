@@ -3,10 +3,42 @@
 @tailwind utilities;
 
 @layer base {
-    body {
-        @apply bg-primary text-secondary
-    }
-    a {
-        @apply text-gray-400 hover:underline underline-offset-2 decoration-1
-    }
+  body {
+    @apply bg-primary text-secondary font-sans leading-relaxed;
+  }
+  a {
+    @apply text-nord-8 underline-offset-4 decoration-nord-3 hover:text-nord-6 hover:decoration-nord-8;
+  }
+  a:focus-visible,
+  button:focus-visible {
+    @apply outline outline-2 outline-offset-4 outline-nord-8 rounded;
+  }
+}
+
+@layer components {
+  .cursor {
+    @apply inline-block w-[0.6em] h-[1.1em] ml-1.5 bg-nord-8 align-text-bottom;
+    animation: blink 1.1s steps(1) infinite;
+  }
+  .btn {
+    @apply inline-flex items-center gap-3 min-h-[52px] px-6 rounded-md font-mono text-[15px] no-underline transition;
+  }
+  .btn-primary {
+    @apply btn bg-nord-8 text-nord-0 font-bold hover:bg-nord-7 hover:text-nord-0 hover:shadow-[0_0_0_4px_#434C5E] active:bg-nord-9 active:shadow-none active:translate-y-px;
+  }
+  .btn-secondary {
+    @apply btn border border-nord-3 text-nord-6 font-medium hover:bg-nord-1 hover:border-nord-8 hover:text-nord-8 active:bg-nord-2 active:text-nord-6;
+  }
+}
+
+@keyframes blink {
+  50% {
+    opacity: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .cursor {
+    animation: none;
+  }
 }
