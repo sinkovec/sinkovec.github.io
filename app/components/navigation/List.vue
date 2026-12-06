@@ -24,10 +24,6 @@ const navigation: NavigationItem[] = [
     path: '/',
   },
   {
-    title: 'blog',
-    path: '/blog',
-  },
-  {
     title: 'resume',
     path: '/resume',
   },
