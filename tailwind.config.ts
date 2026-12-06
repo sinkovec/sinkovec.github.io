@@ -16,6 +16,22 @@ export default <Partial<Config>>{
       height: {
         a4: '297mm',
       },
+      fontFamily: {
+        mono: [
+          '"JetBrains Mono Variable"',
+          'ui-monospace',
+          'Menlo',
+          'Consolas',
+          'monospace',
+        ],
+        sans: [
+          '"Inter Variable"',
+          'system-ui',
+          '-apple-system',
+          '"Segoe UI"',
+          'sans-serif',
+        ],
+      },
       colors: {
         primary: '#2E3440', // nord-0
         secondary: '#D8DEE9', // nord-4

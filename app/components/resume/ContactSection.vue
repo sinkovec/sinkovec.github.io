@@ -5,7 +5,7 @@
       <Tag v-for="(item, index) in contact" :key="index" class="px-2.5 py-0.5">
         <NuxtLink
           :to="item.link"
-          class="text-neutral-50 flex items-center gap-1.5"
+          class="text-neutral-50 hover:text-neutral-50 flex items-center gap-1.5"
         >
           <Icon :name="item.icon" />
           <span>{{ item.text }}</span>

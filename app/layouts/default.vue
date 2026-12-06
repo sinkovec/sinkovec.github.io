@@ -1,14 +1,12 @@
 <template>
-  <div class="min-h-dvh flex justify-center">
-    <div class="w-11/12 flex flex-col">
-      <AppHeader />
-      <div class="flex justify-center grow py-4">
-        <div class="lg:w-2/3">
-          <slot />
-        </div>
+  <div class="min-h-dvh flex flex-col">
+    <AppHeader />
+    <main class="grow">
+      <div class="mx-auto w-full max-w-6xl px-8">
+        <slot />
       </div>
-      <AppFooter />
-    </div>
+    </main>
+    <AppFooter />
   </div>
 </template>
 

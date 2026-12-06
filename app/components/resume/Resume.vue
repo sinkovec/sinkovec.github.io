@@ -1,5 +1,5 @@
 <template>
-  <div class="grid grid-rows-[18%_82%] grid-cols-[30%_70%] h-full">
+  <div class="grid grid-rows-[auto_minmax(0,1fr)] grid-cols-[30%_70%] h-full">
     <ResumeBioPhoto class="bg-primary" />
     <ResumeHeader
       :name="data.basics.name"
@@ -19,7 +19,7 @@
 </template>
 
 <script lang="ts" setup>
-import data from '../data/resume.yaml'
+import data from '~~/data/resume.yaml'
 
 const contact = computed(() => {
   const result = [
